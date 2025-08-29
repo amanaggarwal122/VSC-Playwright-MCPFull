@@ -1,0 +1,23 @@
+{
+  "name": "playwright-ui-automation",
+  "version": "1.0.0",
+  "description": "Enterprise-level UI automation testing with Playwright, TypeScript, and Cucumber.js (SpecFlow)",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:harrods": "cucumber-js tests/features/harrods-registration.feature --require tests/step-definitions/harrods-registration.steps.ts --require-module ts-node/register",
+    "test:checkout": "cucumber-js tests/features/harrods-checkout.feature --require tests/step-definitions/harrods-checkout.steps.ts --require-module ts-node/register",
+    "test:all": "cucumber-js tests/features/ --require tests/step-definitions/**/*.ts --require-module ts-node/register",
+    "codegen": "playwright codegen",
+    "install:browsers": "playwright install"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.10.0",
+    "@cucumber/cucumber": "^9.2.0",
+    "ts-node": "^10.9.1"
+  }
+}
